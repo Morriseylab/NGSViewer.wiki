@@ -7,8 +7,6 @@ The [PCA](https://www.nature.com/articles/nbt0308-303) plot tab displays the bip
 
 The Project Summary and Results tab, for the selected project and comparison, will display the limma (differential expression analysis) output for that comparison in a table. Clicking on any row will display the dot plot for that gene. The dot-plot can display the data by any category selected from the options provided. The results can be filtered from the options provided in the Controls box and downloaded as a csv file.
 
-Note:Make sure the radio button 'None' is not selected when setting FC and P.Value cutoffs
-
 The Volcano plot subtab, as the name suggests, displays the volcano plot.The 'View Limma results of multiple contrasts' subtab displays a table of just the foldchange and adjusted pvalues of multiple comparisons.
 
 ### 3. Raw Expression Data
