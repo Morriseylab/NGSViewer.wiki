@@ -11,3 +11,14 @@ The input for this website is in the form of a list saved as an RData/RDS object
 
 NGSViewer reads in this input data object and enables users to view and interact with their data. Apart from accessing the raw data and the analysis results, users can also download several like PCA-plots, volcano plots and heatmaps
 
+### PCA Plot
+![1](https://github.com/bapoorva/NGS_test/blob/master/1.png)
+
+### Differential Expression Analysis Results
+![2](https://github.com/bapoorva/NGS_test/blob/master/2.png)
+
+### Heatmap
+![3](https://github.com/bapoorva/NGS_test/blob/master/3.png)
+
+### Pathway Analysis using ReactomePA
+![4](https://github.com/bapoorva/NGS_test/blob/master/4.png)
