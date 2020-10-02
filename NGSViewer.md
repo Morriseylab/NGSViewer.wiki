@@ -1,4 +1,3 @@
-# NGSViewer
 
 NGSViewer is an R-Shiny based website for viewing RNA-Seq and microarray data that has been analysed using our [pipeline.](https://github.com/Morriseylab/scripts) 
 
